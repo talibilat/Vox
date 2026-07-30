@@ -122,7 +122,7 @@ Earshot treats that as validation: it is the wrapper that gives any terminal age
 
 Earshot is a personal tool first: no SLAs, no multi-user, no production hardening.
 
-## Development
+## Development 
 
 ```sh
 git clone https://github.com/talibilat/earshot && cd earshot
