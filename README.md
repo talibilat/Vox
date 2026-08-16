@@ -1,7 +1,7 @@
 # Earshot
 
 Voice-to-voice control for terminal coding agents.
-You speak to your agents; they speak back.
+You speak to your agents; they speak back
 No keyboard, no reading walls of markdown, and it scales from one agent to a named fleet of sixteen you conduct by voice.
 
 > Release status: source-ready; the public demo recording and PyPI publication are release-gate tasks tracked in `docs/tickets/P3-02.md`.
